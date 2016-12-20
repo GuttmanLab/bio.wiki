@@ -61,6 +61,16 @@ The following constructs a two-block annotation with a builder, then filters a B
               .forEach(x -> System.out.println(x));
     }
 
+The builder classes are static nested classes of the class they build. For example, <code>GeneBuilder</code> is in <code>Gene</code>. Eclipse doesn't know how to import them automatically. Import <code>GeneBuilder</code> and create an instance with
+
+    import edu.caltech.lncrna.bio.annotation.Gene.GeneBuilder;
+    GeneBuilder gb = new GeneBuilder();
+
+Alternatively, you can import Gene, which Eclipse will do for you, and get the builder with
+
+    import edu.caltech.lncrna.bio.annotation.Gene;
+    GeneBuilder gb = new Gene.GeneBuilder();
+
 ## alignment
 
 This package contains classes for dealing with alignments. There are two main interfaces which need to be explained:
