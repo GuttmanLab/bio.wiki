@@ -24,7 +24,8 @@ Constructing a FASTQ sequence requires either a byte array of quality scores,
 
 or the corresponding String and an encoding scheme.
 
-    FastqSequence fastq = new FastqSequence("ExampleName", "AGGTAGGCTT", "DIID##???I", PhredEncoding.SANGER);
+    FastqSequence fastq = new FastqSequence("ExampleName", "AGGTAGGCTT", "DIID##???I",
+            PhredEncoding.SANGER);
 
 See the [FASTQ format Wikipedia page](https://en.wikipedia.org/wiki/FASTQ_format#Encoding) for information on different Phred encodings.
 
